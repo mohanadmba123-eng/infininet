@@ -1,0 +1,5 @@
+/* src/App.css — إضافات بسيطة */
+input::placeholder {
+  color: #94a3b8;
+  font-family: 'Tajawal', sans-serif;
+}
